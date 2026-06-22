@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --principal:#2f9f9a;
+    --principal-oscuro:#1f6f6b;
+    --texto:#23313f;
+    --gris:#7b8491;
+    --fondo:#f7f8f8;
+    --borde:#d9e2e2;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', serif;
+    background:var(--fondo);
+    color:var(--texto);
+    padding:35px 15px;
+}
+
+.container{
+    max-width:980px;
+    margin:auto;
+    background:#ffffff;
+    padding:42px;
+    border-radius:6px;
+    border:1px solid var(--borde);
+}
+
+h1{
+    text-align:left;
+    color:var(--texto);
+    margin-bottom:12px;
+    font-size:30px;
+    border-bottom:3px solid var(--principal);
+    padding-bottom:14px;
+}
+
+h2,h3{
+    color:var(--texto);
+    margin-top:28px;
+    margin-bottom:15px;
+}
+
+.small{
+    font-family:'Segoe UI', Arial, sans-serif;
+    font-size:15px;
+    color:var(--gris);
+    margin-bottom:28px;
+    line-height:1.7;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input:not([type="radio"]):not([type="checkbox"]){
+    width:100%;
+    padding:13px;
+    margin-bottom:15px;
+    border:1px solid var(--borde);
+    border-radius:4px;
+    font-size:15px;
+    background:#fff;
+}
+
+input:focus{
+    outline:none;
+    border-color:var(--principal);
+}
+
+.consentimiento{
+    display:block;
+    margin:22px 0;
+    line-height:1.6;
+    color:var(--gris);
+}
+
+.item{
+    border:1px solid var(--borde);
+    border-radius:6px;
+    padding:22px;
+    margin-bottom:18px;
+    background:#ffffff;
+}
+
+.item h4{
+    margin-bottom:16px;
+    color:var(--texto);
+    font-size:18px;
+    border-left:4px solid var(--principal);
+    padding-left:10px;
+}
+
+.item label{
+    display:block;
+    margin-bottom:11px;
+    cursor:pointer;
+    line-height:1.5;
+}
+
+.item input[type="radio"]{
+    margin-right:9px;
+    accent-color:var(--principal);
+}
+
+canvas{
+    width:100%;
+    height:180px;
+    border:1px solid var(--borde);
+    border-radius:6px;
+    background:white;
+    margin-bottom:15px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:2px solid var(--principal);
+    border-radius:4px;
+    background:white;
+    color:var(--principal-oscuro);
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:10px;
+    transition:.3s;
+    text-transform:uppercase;
+}
+
+button:hover{
+    background:var(--principal);
+    color:white;
+}
+
+.success{
+    display:none;
+    text-align:center;
+}
+
+.success p{
+    color:var(--gris);
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:24px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+}
